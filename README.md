@@ -1,4 +1,4 @@
-# NearFix
+# NearFix 
 
 A location-based repair service platform where customers can post device repair requests, receive bids from local service providers, and manage the entire repair process — from bidding to chat to reviews.
 
